@@ -1,0 +1,6 @@
+data/raw/
+data/processed/
+*.pkl
+*.parquet
+__pycache__/
+*.pyc
